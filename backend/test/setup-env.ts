@@ -1,0 +1,9 @@
+process.env['NODE_ENV'] ??= 'test';
+process.env['PORT'] ??= '3000';
+process.env['DATABASE_URL'] ??= 'mysql://test:test@127.0.0.1:3307/patient_test';
+process.env['JWT_ACCESS_SECRET'] ??= 'access-test-secret-with-32-chars-minimum';
+process.env['JWT_REFRESH_SECRET'] ??= 'refresh-test-secret-with-32-chars-min';
+process.env['OTP_HMAC_SECRET'] ??= 'otp-test-secret-with-at-least-32-chars';
+process.env['JWT_ACCESS_EXPIRY'] ??= '15m';
+process.env['JWT_REFRESH_EXPIRY'] ??= '30d';
+process.env['CORS_ALLOWED_ORIGINS'] ??= 'http://localhost:3000';

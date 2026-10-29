@@ -1,0 +1,32 @@
+{
+  "onboarding": {
+    "skip": "Skip",
+    "patientPortal": "Patient Portal",
+    "subtitle": "Smart OP Queue Management & Tele-Consultations",
+    "continueWithMobile": "Continue with Mobile",
+    "continueWithGoogle": "Continue with Google",
+    "hipaaNotice": "Your data is encrypted & HIPAA-compliant protected.",
+    "termsNotice": "By continuing, you agree to our ",
+    "terms": "Terms",
+    "and": " & ",
+    "privacyPolicy": "Privacy Policy",
+    "slide1": {
+      "headline": "Skip the queue",
+      "text": "Track your OP token live from home and arrive just in time."
+    },
+    "slide2": {
+      "headline": "Consult from anywhere",
+      "text": "Video call your doctor, no travel needed."
+    },
+    "slide3": {
+      "headline": "Everything in one place",
+      "text": "Prescriptions and reports, always with you."
+    },
+    "language": {
+      "title": "Select Language",
+      "en": "English",
+      "ta": "தமிழ் (Tamil)",
+      "hi": "हिन्दी (Hindi)"
+    }
+  }
+}
